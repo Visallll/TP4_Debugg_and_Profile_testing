@@ -1,0 +1,28 @@
+         97940 function calls (97611 primitive calls) in 0.280 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1186 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.001    0.001    0.280    0.280 D:\I5\I5_Mine\APDS\TP\TP4\Ex5\exercise5_etl.py:138(etl_optimized)
+        3    0.000    0.000    0.077    0.026 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\util\_decorators.py:325(wrapper)
+        2    0.000    0.000    0.077    0.038 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\generic.py:3819(to_csv)
+        2    0.000    0.000    0.076    0.038 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\format.py:965(to_csv)
+        2    0.000    0.000    0.076    0.038 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\csvs.py:246(save)
+        1    0.000    0.000    0.075    0.075 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\parsers\readers.py:868(read_csv)
+        1    0.000    0.000    0.075    0.075 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\parsers\readers.py:583(_read)
+        2    0.000    0.000    0.074    0.037 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\csvs.py:272(_save)
+        2    0.001    0.001    0.074    0.037 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\csvs.py:305(_save_body)
+        3    0.033    0.011    0.072    0.024 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\formats\csvs.py:315(_save_chunk)
+        1    0.000    0.000    0.070    0.070 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\parsers\readers.py:1907(read)
+        1    0.065    0.065    0.066    0.066 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\io\parsers\c_parser_wrapper.py:222(read)
+        2    0.000    0.000    0.066    0.033 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\strings\accessor.py:132(wrapper)
+        2    0.015    0.008    0.065    0.033 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\strings\object_array.py:46(_str_map)
+       20    0.000    0.000    0.063    0.003 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\internals\managers.py:317(apply)
+        1    0.000    0.000    0.048    0.048 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\strings\accessor.py:1432(replace)
+        1    0.000    0.000    0.048    0.048 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\strings\object_array.py:188(_str_replace)
+       20    0.001    0.000    0.037    0.002 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\indexes\base.py:7836(get_values_for_csv)
+        3    0.000    0.000    0.037    0.012 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\frame.py:1404(_get_values_for_csv)
+        3    0.000    0.000    0.037    0.012 C:\Users\Visal\AppData\Roaming\Python\Python311\site-packages\pandas\core\internals\managers.py:478(get_values_for_csv)
+
+
